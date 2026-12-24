@@ -615,7 +615,7 @@ function battle.createInfoEffect(id, x, y, direction, layer) end
 ---@param direction? integer 朝向（1=右，-1=左，默认为1）
 ---@param layer? integer 渲染层级（-2/-1/1，默认1）
 ---@return guilib.Effect
-function battle.createInfoEffect(id, x, y, direction, layer) end
+function battle.createWeatherEffect(id, x, y, direction, layer) end
 
 
 return battle
